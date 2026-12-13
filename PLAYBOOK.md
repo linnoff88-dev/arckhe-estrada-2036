@@ -1,6 +1,6 @@
 # PLAYBOOK — Estrada 2036, da pasta vazia à página com a idade em cada data
 
-Guia (o que é e por que importa): https://inematds.github.io/estrada-2036/guia/ · Kit pronto: https://github.com/inematds/estrada-2036
+Guia (o que é e por que importa): https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/ · Kit pronto: https://github.com/linnoff88-dev/arckhe-estrada-2036
 
 ## 1. O que você vai construir
 
@@ -72,7 +72,7 @@ Faixa de anos usa `de` e `ate`; "2030, mais ou menos um ano" leva também `"cent
 Para começar com o arquivo do kit:
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/inematds/estrada-2036/main/estrada.json
+curl -fsSLO https://raw.githubusercontent.com/linnoff88-dev/arckhe-estrada-2036/main/estrada.json
 ```
 
 Conferência: `python3 -c "import json;print(len(json.load(open('estrada.json'))['paradas']))"` → `17`.
@@ -92,8 +92,8 @@ Aceite --hoje AAAA-MM-DD para testar o futuro. Ano inválido dá mensagem que en
 Ou copie o pronto:
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/inematds/estrada-2036/main/estrada.py
-curl -fsSL -o testes/test_estrada.py https://raw.githubusercontent.com/inematds/estrada-2036/main/testes/test_estrada.py
+curl -fsSLO https://raw.githubusercontent.com/linnoff88-dev/arckhe-estrada-2036/main/estrada.py
+curl -fsSL -o testes/test_estrada.py https://raw.githubusercontent.com/linnoff88-dev/arckhe-estrada-2036/main/testes/test_estrada.py
 ```
 
 O trecho que decide em que ano a parada aparece (de `estrada.py`):
@@ -123,7 +123,7 @@ Conferência: o primeiro mostra a próxima data (31/12/2027); o segundo lista as
 ### Passo 5 — O pedido do plano (🧠)
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/inematds/estrada-2036/main/PROMPT.md
+curl -fsSLO https://raw.githubusercontent.com/linnoff88-dev/arckhe-estrada-2036/main/PROMPT.md
 ```
 
 Troque no texto o endereço do `estrada.json` pelo seu. Conferência: cole numa IA de conversa; a primeira resposta tem de ser uma pergunta só.
@@ -133,7 +133,7 @@ Troque no texto o endereço do `estrada.json` pelo seu. Conferência: cole numa 
 O jeito mais curto é partir do kit inteiro, trocar o `estrada.json` e refazer os dados da página:
 
 ```bash
-cd .. && git clone https://github.com/inematds/estrada-2036.git kit && cd kit
+cd .. && git clone https://github.com/linnoff88-dev/arckhe-estrada-2036.git kit && cd kit
 python3 gerar_dados_guia.py
 python3 -m unittest discover -s testes
 python3 -m http.server 8000

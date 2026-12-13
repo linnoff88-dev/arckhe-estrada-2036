@@ -9,7 +9,7 @@ If your AI chat can’t open links, download [estrada.json](estrada.json) and at
 Help me put together a 12-month plan based on dates people have given for AI milestones through 2036.
 
 WHERE TO FIND THE DATES
-Read https://raw.githubusercontent.com/inematds/estrada-2036/main/estrada.json (or the file I attached).
+Read https://raw.githubusercontent.com/linnoff88-dev/arckhe-estrada-2036/main/estrada.json (or the file I attached).
 If you can’t read it, stop and tell me. Don’t rely on memory.
 Use only the dates in that file. For each date, give its type (measured, forecast, target, or plan), who gave it, and when.
 A forecast is a prediction. A plan only happens if it’s adopted. Don’t make up numbers, dates, sources, job openings, or salaries.

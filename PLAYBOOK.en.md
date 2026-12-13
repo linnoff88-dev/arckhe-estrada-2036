@@ -1,6 +1,6 @@
 # PLAYBOOK — Estrada 2036, from an empty folder to a page that shows your age on each date
 
-Guide (what it is and why it matters): https://inematds.github.io/estrada-2036/guia/en/ · Ready-to-use kit: https://github.com/inematds/estrada-2036
+Guide (what it is and why it matters): https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/en/ · Ready-to-use kit: https://github.com/linnoff88-dev/arckhe-estrada-2036
 
 ## 1. What you’ll build
 
@@ -71,7 +71,7 @@ Use `de` and `ate` for a range of years. For “2030, give or take a year,” al
 To start with the file from the kit, run this command.
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/inematds/estrada-2036/main/estrada.json
+curl -fsSLO https://raw.githubusercontent.com/linnoff88-dev/arckhe-estrada-2036/main/estrada.json
 ```
 
 Check that `python3 -c "import json;print(len(json.load(open('estrada.json'))['paradas']))"` prints `17`.
@@ -91,8 +91,8 @@ Accept --hoje AAAA-MM-DD so future dates can be tested. If a year is invalid, pr
 Or copy the finished program and its tests.
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/inematds/estrada-2036/main/estrada.py
-curl -fsSL -o testes/test_estrada.py https://raw.githubusercontent.com/inematds/estrada-2036/main/testes/test_estrada.py
+curl -fsSLO https://raw.githubusercontent.com/linnoff88-dev/arckhe-estrada-2036/main/estrada.py
+curl -fsSL -o testes/test_estrada.py https://raw.githubusercontent.com/linnoff88-dev/arckhe-estrada-2036/main/testes/test_estrada.py
 ```
 
 This snippet from `estrada.py` decides which year each stop appears in.
@@ -122,7 +122,7 @@ The first command shows the next date (12/31/2027). The second lists the stops w
 ### Step 5 — Ask for a plan (🧠)
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/inematds/estrada-2036/main/PROMPT.en.md
+curl -fsSLO https://raw.githubusercontent.com/linnoff88-dev/arckhe-estrada-2036/main/PROMPT.en.md
 ```
 
 In the prompt, replace the address for `estrada.json` with your own. Paste the prompt into an AI chat and check that the first reply contains just one question.
@@ -132,7 +132,7 @@ In the prompt, replace the address for `estrada.json` with your own. Paste the p
 The quickest way is to start with the full kit, replace `estrada.json`, and rebuild the page data.
 
 ```bash
-cd .. && git clone https://github.com/inematds/estrada-2036.git kit && cd kit
+cd .. && git clone https://github.com/linnoff88-dev/arckhe-estrada-2036.git kit && cd kit
 python3 gerar_dados_guia.py
 python3 -m unittest discover -s testes
 python3 -m http.server 8000

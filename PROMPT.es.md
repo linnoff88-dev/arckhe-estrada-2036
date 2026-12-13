@@ -9,7 +9,7 @@ Si tu IA no puede abrir enlaces, descarga el archivo [estrada.json](estrada.json
 Vamos a armar un plan de 12 meses con las fechas que se han señalado para la IA de aquí a 2036.
 
 FUENTE DE LAS FECHAS
-Lee https://raw.githubusercontent.com/inematds/estrada-2036/main/estrada.json (o el archivo que te envié).
+Lee https://raw.githubusercontent.com/linnoff88-dev/arckhe-estrada-2036/main/estrada.json (o el archivo que te envié).
 Si no puedes leerlo, detente y avísame. No sigas de memoria.
 Usa solo las fechas de ese archivo. Para cada una, indica el tipo (medido, previsión, meta o plan), quién la señaló y cuándo.
 Una previsión no es un hecho. Un plan solo se lleva a cabo si se adopta. No inventes cifras, fechas, fuentes, ofertas de trabajo ni sueldos.

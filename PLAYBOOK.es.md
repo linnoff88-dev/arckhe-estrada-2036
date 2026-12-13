@@ -1,6 +1,6 @@
 # PLAYBOOK — Estrada 2036, de una carpeta vacía a una página que muestra tu edad en cada fecha
 
-Guía (qué es y por qué importa): https://inematds.github.io/estrada-2036/guia/es/ · Kit listo para usar: https://github.com/inematds/estrada-2036
+Guía (qué es y por qué importa): https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/es/ · Kit listo para usar: https://github.com/linnoff88-dev/arckhe-estrada-2036
 
 ## 1. Lo que vas a construir
 
@@ -71,7 +71,7 @@ Para un rango de años, usa `de` y `ate`. Para «2030, con un año de margen», 
 Para empezar con el archivo del kit:
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/inematds/estrada-2036/main/estrada.json
+curl -fsSLO https://raw.githubusercontent.com/linnoff88-dev/arckhe-estrada-2036/main/estrada.json
 ```
 
 Para verificar, ejecuta `python3 -c "import json;print(len(json.load(open('estrada.json'))['paradas']))"`. Debe mostrar `17`.
@@ -91,8 +91,8 @@ Acepta --hoje AAAA-MM-DD para probar fechas futuras. Si el año no es válido, m
 O copia los archivos listos para usar:
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/inematds/estrada-2036/main/estrada.py
-curl -fsSL -o testes/test_estrada.py https://raw.githubusercontent.com/inematds/estrada-2036/main/testes/test_estrada.py
+curl -fsSLO https://raw.githubusercontent.com/linnoff88-dev/arckhe-estrada-2036/main/estrada.py
+curl -fsSL -o testes/test_estrada.py https://raw.githubusercontent.com/linnoff88-dev/arckhe-estrada-2036/main/testes/test_estrada.py
 ```
 
 Este fragmento de `estrada.py` decide en qué año aparece la parada:
@@ -122,7 +122,7 @@ El primer comando debe mostrar la próxima fecha (31/12/2027). El segundo debe l
 ### Paso 5 — Pedir el plan (🧠)
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/inematds/estrada-2036/main/PROMPT.es.md
+curl -fsSLO https://raw.githubusercontent.com/linnoff88-dev/arckhe-estrada-2036/main/PROMPT.es.md
 ```
 
 Reemplaza en el texto la dirección de `estrada.json` por la tuya. Para verificar, pega el texto en un chat con IA. La primera respuesta debe ser una sola pregunta.
@@ -132,7 +132,7 @@ Reemplaza en el texto la dirección de `estrada.json` por la tuya. Para verifica
 Lo más rápido es partir del kit completo, reemplazar `estrada.json` y volver a generar los datos de la página:
 
 ```bash
-cd .. && git clone https://github.com/inematds/estrada-2036.git kit && cd kit
+cd .. && git clone https://github.com/linnoff88-dev/arckhe-estrada-2036.git kit && cd kit
 python3 gerar_dados_guia.py
 python3 -m unittest discover -s testes
 python3 -m http.server 8000

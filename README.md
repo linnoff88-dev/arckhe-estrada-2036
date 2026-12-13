@@ -1,6 +1,6 @@
 # Estrada 2036
 
-[![Estrada 2036: que idade você vai ter em cada data da IA?](guia/assets/banner.jpg)](https://inematds.github.io/estrada-2036/guia/)
+[![Estrada 2036: que idade você vai ter em cada data da IA?](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,21 +14,21 @@ plano), quem falou, quando, a fonte, o sinal que prova e uma coisa para fazer ag
 
 ## 📖 Guia de uso
 
-**https://inematds.github.io/estrada-2036/guia/**: digite o ano em que nasceu e veja a sua estrada, no navegador.
+**https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/**: digite o ano em que nasceu e veja a sua estrada, no navegador.
 O ano que você digita não sai do seu aparelho.
 
 **🎬 Vídeo:** [Quantos anos você vai ter em 2036? 4 datas da IA, de 2027 até lá](https://www.youtube.com/watch?v=_TngrkXyg7Y) (45 segundos)
 
 - Plano de 12 meses com a sua IA: [PROMPT.md](PROMPT.md)
 - Construir do zero, com outras datas: [PLAYBOOK.md](PLAYBOOK.md)
-- Exemplo com uma família inventada: [exemplo/estrada.md](exemplo/estrada.md) · [página](https://inematds.github.io/estrada-2036/exemplo/estrada.html)
+- Exemplo com uma família inventada: [exemplo/estrada.md](exemplo/estrada.md) · [página](https://linnoff88-dev.github.io/arckhe-estrada-2036/exemplo/estrada.html)
 
 ## Para começar sem programar
 
 Abra o Claude Code ou o Codex numa pasta sua e cole:
 
 ```text
-Leia o projeto https://github.com/inematds/estrada-2036 (o README, o PROMPT.md e o estrada.json) e me explique em linguagem simples o que ele faz e o que ele não promete. Não instale nem mude nada antes do meu sim. Com o meu sim: 1) baixe o projeto numa pasta minha e rode os testes; 2) me pergunte, uma coisa por vez, em que ano eu nasci, qual é o meu trabalho e quem mora comigo, com o ano em que cada um nasceu; 3) gere a minha estrada e abra a página para eu ver e imprimir; 4) siga o PROMPT.md e monte comigo um plano de 12 meses, com uma ação por mês. Use só as datas do estrada.json, dizendo sempre se é medido, previsão, meta ou plano. Não invente número, data nem fonte. O que eu responder fica no meu computador.
+Leia o projeto https://github.com/linnoff88-dev/arckhe-estrada-2036 (o README, o PROMPT.md e o estrada.json) e me explique em linguagem simples o que ele faz e o que ele não promete. Não instale nem mude nada antes do meu sim. Com o meu sim: 1) baixe o projeto numa pasta minha e rode os testes; 2) me pergunte, uma coisa por vez, em que ano eu nasci, qual é o meu trabalho e quem mora comigo, com o ano em que cada um nasceu; 3) gere a minha estrada e abra a página para eu ver e imprimir; 4) siga o PROMPT.md e monte comigo um plano de 12 meses, com uma ação por mês. Use só as datas do estrada.json, dizendo sempre se é medido, previsão, meta ou plano. Não invente número, data nem fonte. O que eu responder fica no meu computador.
 ```
 
 ## O que ele não faz
@@ -45,7 +45,7 @@ Leia o projeto https://github.com/inematds/estrada-2036 (o README, o PROMPT.md e
 Python 3.8 ou mais novo, só a biblioteca padrão. Testado em Linux com Python 3.12, em 12/12/2026.
 
 ```bash
-git clone https://github.com/inematds/estrada-2036.git
+git clone https://github.com/linnoff88-dev/arckhe-estrada-2036.git
 cd estrada-2036
 python3 -m unittest discover -s testes
 ```
@@ -102,10 +102,10 @@ Decrypt, 24/7 Wall St. (relatório do Goldman Sachs), Teslarati e [AI 2040: Plan
 
 ## Vizinhos
 
-[Placar 2027](https://inematds.github.io/placar-ia-2027/guia/) · [Relógio 2027](https://inematds.github.io/relogio-2027/guia/) ·
-[Escada 2028](https://inematds.github.io/futuro2028/guia/) · [Pare e pense 2027](https://inematds.github.io/pare-e-pense-2027/guia/) ·
-[Cinco futuros](https://github.com/inematds/cinco-futuros) (em construção)
+[Placar 2027](https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/) · [Relógio 2027](https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/) ·
+[Escada 2028](https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/) · [Pare e pense 2027](https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/) ·
+[Cinco futuros](https://github.com/linnoff88-dev/cinco-futuros) (em construção)
 
 ## Licença
 
-MIT. Feito pelo [INEMA.CLUB](https://inema.club), grátis, direto na internet.
+MIT. Feito pelo [ARCKHÉ AI](https://arckhe), grátis, direto na internet.

@@ -9,7 +9,7 @@ Se a sua IA não abre links, baixe o arquivo [estrada.json](estrada.json) e envi
 Você vai montar comigo um plano de 12 meses, com base nas datas que marcaram para a IA até 2036.
 
 FONTE DAS DATAS
-Leia https://raw.githubusercontent.com/inematds/estrada-2036/main/estrada.json (ou o arquivo que eu enviei).
+Leia https://raw.githubusercontent.com/linnoff88-dev/arckhe-estrada-2036/main/estrada.json (ou o arquivo que eu enviei).
 Se não conseguir ler, pare e me diga. Não siga de memória.
 Use só as datas desse arquivo. Em cada uma, diga o tipo (medido, previsão, meta ou plano), quem disse e quando.
 Previsão não é fato. Plano só acontece se for adotado. Não invente número, data, fonte, vaga nem salário.

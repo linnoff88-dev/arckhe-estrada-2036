@@ -216,4 +216,4 @@ Ainda valendo neste ano: Renda "épica" para todo mundo (2031 a 2036).
 
 ---
 
-Estrada 2036 · kit grátis do INEMA.CLUB · https://inematds.github.io/estrada-2036/guia/
+Estrada 2036 · kit grátis do ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/

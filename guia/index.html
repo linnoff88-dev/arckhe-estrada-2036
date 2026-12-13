@@ -5,18 +5,19 @@
 -->
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Estrada 2036 — que idade você vai ter em cada data da IA</title>
-<meta name="description" content="Digite o ano em que nasceu e veja a sua idade em cada data que marcaram para a IA até 2036: quem disse, se é previsão, meta ou plano, e o que fazer agora. Grátis no INEMA, sem cadastro.">
+<meta name="description" content="Digite o ano em que nasceu e veja a sua idade em cada data que marcaram para a IA até 2036: quem disse, se é previsão, meta ou plano, e o que fazer agora. Grátis no ARCKHÉ AI, sem cadastro.">
 <meta property="og:title" content="A IA tem datas até 2036. Que idade você vai ter?">
-<meta property="og:description" content="Digite o ano em que nasceu e veja a sua estrada. Grátis no inema.club, direto na internet.">
-<meta property="og:image" content="https://inematds.github.io/estrada-2036/guia/assets/banner.jpg">
-<meta property="og:url" content="https://inematds.github.io/estrada-2036/guia/">
-<link rel="canonical" href="https://inematds.github.io/estrada-2036/guia/">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/estrada-2036/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/estrada-2036/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/estrada-2036/guia/es/">
+<meta property="og:description" content="Digite o ano em que nasceu e veja a sua estrada. Grátis no arckhe, direto na internet.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/assets/banner.jpg">
+<meta property="og:url" content="https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/">
+<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -24,18 +25,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -46,7 +47,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -60,7 +61,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -73,11 +74,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -209,7 +210,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -252,14 +253,14 @@
   .e-fotos{position:relative;aspect-ratio:16/8.2;background:#0c0c10}
   .e-fotos img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%;opacity:0;transition:opacity .7s}
   .e-fotos img.on{opacity:1}
-  .e-frase{background:#FACC15;color:#1a1206;font:800 clamp(1.25rem,3.4vw,2.2rem)/1.2 Sora,sans-serif;letter-spacing:-.02em;padding:16px 22px;min-height:2.2em;display:flex;align-items:center}
+  .e-frase{background:#6C67BD;color:#0a0a14;font:800 clamp(1.25rem,3.4vw,2.2rem)/1.2 Sora,sans-serif;letter-spacing:-.02em;padding:16px 22px;min-height:2.2em;display:flex;align-items:center}
   .e-trilho{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));background:#14141b}
   .e-ano{appearance:none;border:0;border-right:1px solid #272730;background:transparent;color:#e9e9ee;padding:12px 4px 13px;cursor:pointer;display:grid;gap:2px;font-family:Sora,sans-serif;text-align:center;border-bottom:4px solid transparent}
   .e-ano b{font-weight:600;font-size:.88rem;color:#b4b4c0}
   .e-ano span{font-weight:800;font-size:1.5rem;line-height:1.1}
   .e-ano:hover{background:#1e1e28}
-  .e-ano[aria-pressed=true]{background:#272730;border-bottom-color:#FACC15}
-  .e-ano[aria-pressed=true] span,.e-ano[aria-pressed=true] b{color:#FACC15}
+  .e-ano[aria-pressed=true]{background:#272730;border-bottom-color:#6C67BD}
+  .e-ano[aria-pressed=true] span,.e-ano[aria-pressed=true] b{color:#6C67BD}
   .e-ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
   .e-ctl .btn{min-height:46px}
   .e-aviso{color:var(--mut);font-size:.95rem}
@@ -321,9 +322,7 @@
   <span class="marca">
     <a class="logo" href="#top">🛣️ Estrada 2036</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Seções">
     <a href="#estrada">A sua estrada</a><a href="#tipos">Os 4 tipos de data</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#prova">Medido</a>
@@ -649,22 +648,22 @@
       <button class="btn" id="copiar" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copiar o pedido</span></button>
     </div>
-<pre id="pedidoTxt">Leia o projeto https://github.com/inematds/estrada-2036 (o README, o PROMPT.md e o estrada.json) e me explique em linguagem simples o que ele faz e o que ele não promete. Não instale nem mude nada antes do meu sim. Com o meu sim: 1) baixe o projeto numa pasta minha e rode os testes; 2) me pergunte, uma coisa por vez, em que ano eu nasci, qual é o meu trabalho e quem mora comigo, com o ano em que cada um nasceu; 3) gere a minha estrada e abra a página para eu ver e imprimir; 4) siga o PROMPT.md e monte comigo um plano de 12 meses, com uma ação por mês. Use só as datas do estrada.json, dizendo sempre se é medido, previsão, meta ou plano. Não invente número, data nem fonte. O que eu responder fica no meu computador.</pre>
+<pre id="pedidoTxt">Leia o projeto https://github.com/linnoff88-dev/arckhe-estrada-2036 (o README, o PROMPT.md e o estrada.json) e me explique em linguagem simples o que ele faz e o que ele não promete. Não instale nem mude nada antes do meu sim. Com o meu sim: 1) baixe o projeto numa pasta minha e rode os testes; 2) me pergunte, uma coisa por vez, em que ano eu nasci, qual é o meu trabalho e quem mora comigo, com o ano em que cada um nasceu; 3) gere a minha estrada e abra a página para eu ver e imprimir; 4) siga o PROMPT.md e monte comigo um plano de 12 meses, com uma ação por mês. Use só as datas do estrada.json, dizendo sempre se é medido, previsão, meta ou plano. Não invente número, data nem fonte. O que eu responder fica no meu computador.</pre>
   </div>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
   </div>
   <figure class="print"><img src="assets/print-folha.jpg" alt="Folha pessoal de exemplo: a idade de Marina, de Davi e de Célia em cada ano, com a cena da rua e as ações" loading="lazy" width="1400" height="788"><figcaption>A folha pessoal, com uma família inventada: Marina, 38 anos, o filho Davi e a mãe Célia. <a href="../exemplo/estrada.html">Abrir o exemplo inteiro</a></figcaption></figure>
   <div class="cartoes3" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))">
     <div class="bloco"><h3>Quer só usar, sem instalar?</h3><p class="mut"><a href="#estrada">A estrada desta página</a> já mostra a sua idade em cada data. Para o plano, use o botão "Copiar o pedido do plano", no começo desta parte.</p></div>
-    <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador. Está tudo em <a href="https://github.com/inematds/estrada-2036" target="_blank" rel="noopener">https://github.com/inematds/estrada-2036</a>, grátis e aberto.</p></div>
-    <div class="bloco"><h3>É técnico?</h3><p class="mut">O passo a passo está no <a href="https://github.com/inematds/estrada-2036#instala%C3%A7%C3%A3o-t%C3%A9cnica" target="_blank" rel="noopener">README</a>. Para montar o seu, com outras datas: <a href="https://github.com/inematds/estrada-2036/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir do zero (playbook)</a>.</p></div>
+    <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador. Está tudo em <a href="https://github.com/linnoff88-dev/arckhe-estrada-2036" target="_blank" rel="noopener">https://github.com/linnoff88-dev/arckhe-estrada-2036</a>, grátis e aberto.</p></div>
+    <div class="bloco"><h3>É técnico?</h3><p class="mut">O passo a passo está no <a href="https://github.com/linnoff88-dev/arckhe-estrada-2036#instala%C3%A7%C3%A3o-t%C3%A9cnica" target="_blank" rel="noopener">README</a>. Para montar o seu, com outras datas: <a href="https://github.com/linnoff88-dev/arckhe-estrada-2036/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir do zero (playbook)</a>.</p></div>
   </div>
 </div></section>
 
 <script type="text/plain" id="planoTxt">Você vai montar comigo um plano de 12 meses, com base nas datas que marcaram para a IA até 2036.
 
 FONTE DAS DATAS
-Leia https://raw.githubusercontent.com/inematds/estrada-2036/main/estrada.json (ou o arquivo que eu enviei).
+Leia https://raw.githubusercontent.com/linnoff88-dev/arckhe-estrada-2036/main/estrada.json (ou o arquivo que eu enviei).
 Se não conseguir ler, pare e me diga. Não siga de memória.
 Use só as datas desse arquivo. Em cada uma, diga o tipo (medido, previsão, meta ou plano), quem disse e quando.
 Previsão não é fato. Plano só acontece se for adotado. Não invente número, data, fonte, vaga nem salário.
@@ -737,31 +736,31 @@ Escreva em português simples, sem termo técnico e sem exagero. Comece pela per
   </div>
 </div>
   <h2 style="margin-top:52px">Quer olhar mais de perto?</h2>
-  <p class="sub">Outros guias grátis do INEMA, cada um com uma pergunta diferente.</p>
+  <p class="sub">Outros guias grátis do ARCKHÉ AI, cada um com uma pergunta diferente.</p>
   <div class="viz">
-    <a href="https://inematds.github.io/placar-ia-2027/guia/"><b>Placar 2027</b><span>Dez previsões para 2027 e o sinal que prova cada uma.</span></a>
-    <a href="https://inematds.github.io/relogio-2027/guia/"><b>Relógio 2027</b><span>Como se preparar enquanto o prazo corre.</span></a>
-    <a href="https://inematds.github.io/futuro2028/guia/"><b>Escada 2028</b><span>Em que degrau da automação você está.</span></a>
-    <a href="https://inematds.github.io/pare-e-pense-2027/guia/"><b>Pare e pense 2027</b><span>Perguntas para decidir o seu próximo passo.</span></a>
-    <a href="https://github.com/inematds/cinco-futuros"><b>Cinco futuros</b><span>Cinco finais possíveis para a IA. Ainda em construção.</span></a>
+    <a href="https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/"><b>Placar 2027</b><span>Dez previsões para 2027 e o sinal que prova cada uma.</span></a>
+    <a href="https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/"><b>Relógio 2027</b><span>Como se preparar enquanto o prazo corre.</span></a>
+    <a href="https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/"><b>Escada 2028</b><span>Em que degrau da automação você está.</span></a>
+    <a href="https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/"><b>Pare e pense 2027</b><span>Perguntas para decidir o seu próximo passo.</span></a>
+    <a href="https://github.com/linnoff88-dev/cinco-futuros"><b>Cinco futuros</b><span>Cinco finais possíveis para a IA. Ainda em construção.</span></a>
   </div>
 </div></section>
 
 <!-- ========== FECHO ========== -->
 <section class="fecho"><div class="wrap">
   <h2>Que idade você vai ter em 2036, e o que quer ter feito até lá?</h2>
-  <p>A Estrada 2036 é grátis no <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, direto na internet.</p>
+  <p>A Estrada 2036 é grátis no <a href="https://arckhe" target="_blank" rel="noopener">arckhe</a>, direto na internet.</p>
   <div class="cta"><a class="btn" href="#estrada">Ver a minha estrada</a></div>
-  <p class="tresv"><a href="https://github.com/inematds/estrada-2036/blob/main/PROMPT.md" target="_blank" rel="noopener">Pedido do plano de 12 meses</a><a href="https://github.com/inematds/estrada-2036/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir do zero (playbook)</a><a href="https://github.com/inematds/estrada-2036" target="_blank" rel="noopener">O projeto no GitHub</a></p>
+  <p class="tresv"><a href="https://github.com/linnoff88-dev/arckhe-estrada-2036/blob/main/PROMPT.md" target="_blank" rel="noopener">Pedido do plano de 12 meses</a><a href="https://github.com/linnoff88-dev/arckhe-estrada-2036/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir do zero (playbook)</a><a href="https://github.com/linnoff88-dev/arckhe-estrada-2036" target="_blank" rel="noopener">O projeto no GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
-    <span>Estrada 2036 · kit do INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/estrada-2036" target="_blank" rel="noopener">GitHub</a>
+    <span>Estrada 2036 · kit do ARCKHÉ AI</span>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-estrada-2036" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>
@@ -778,7 +777,7 @@ window.ESTRADA_T={lang:'pt-BR',
   disse:'{quem}, {data}',faixa:'Prazo: {f}',agora:'Faça agora:',mais:'Fonte, cuidado e o sinal',cuidado:'Cuidado:',sinal:'O sinal:',mudou:'Já mudou:',mudouT:'antes: {antes}. Agora: {agora}.',fonte:'Abrir a fonte',
   vazio:'Ninguém desta lista marcou uma data para {a}. Ano bom para conferir o que já passou.',aberta:'Ainda no prazo:',
   alt:'A mesma rua em {a}',andar:'Andar sozinho',parar:'Parar',planoOk:'Copiado. Agora cole na conversa com a sua IA.',invalido:'Digite um ano entre 1916 e 2026, com quatro números.',
-  copiada:'Estrada copiada. Cole onde quiser.',copiaErro:'Não deu para copiar neste navegador.',copiaTit:'Minha estrada até 2036',copiaFim:'Previsão não é fato. Datas e fontes: https://inematds.github.io/estrada-2036/guia/'};
+  copiada:'Estrada copiada. Cole onde quiser.',copiaErro:'Não deu para copiar neste navegador.',copiaTit:'Minha estrada até 2036',copiaFim:'Previsão não é fato. Datas e fontes: https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/'};
 </script>
 <script>
 (function(){

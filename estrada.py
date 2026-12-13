@@ -142,7 +142,7 @@ def gerar_md(e):
             s += ["Ninguém desta lista marcou uma data só para este ano. Escreva a sua: ______________________", ""]
         if a["seguem"]:
             s += ["Ainda valendo neste ano: " + "; ".join(f"{p['titulo']} ({faixa(p)})" for p in a["seguem"]) + ".", ""]
-    s += ["---", "", "Estrada 2036 · kit grátis do INEMA.CLUB · https://inematds.github.io/estrada-2036/guia/", ""]
+    s += ["---", "", "Estrada 2036 · kit grátis do ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/", ""]
     return "\n".join(s)
 
 
@@ -218,7 +218,7 @@ def gerar_html(e):
         if a["seguem"]:
             o.append('<p class="seg"><b>Ainda valendo:</b> ' + "; ".join(f'{x(p["titulo"])} ({faixa(p)})' for p in a["seguem"]) + ".</p>")
         o.append("</div></section>")
-    o.append('</main><footer><div class="w">Estrada 2036 · kit grátis do INEMA.CLUB, direto na internet · <a href="https://inematds.github.io/estrada-2036/guia/">guia</a></div></footer></body></html>')
+    o.append('</main><footer><div class="w">Estrada 2036 · kit grátis do ARCKHÉ AI, direto na internet · <a href="https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/">guia</a></div></footer></body></html>')
     return "".join(o)
 
 
