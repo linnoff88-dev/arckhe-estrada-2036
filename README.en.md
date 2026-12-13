@@ -105,7 +105,7 @@ Decrypt, 24/7 Wall St. (Goldman Sachs report), Teslarati, and [AI 2040: Plan A](
 
 [Placar 2027](https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/en/) · [Relógio 2027](https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/en/) ·
 [Escada 2028](https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/en/) · [Pare e pense 2027](https://linnoff88-dev.github.io/arckhe-estrada-2036/guia/en/) ·
-[Cinco futuros](https://github.com/linnoff88-dev/cinco-futuros) (under construction)
+[Cinco futuros](https://github.com/linnoff88-dev/arckhe-cinco-futuros) (under construction)
 
 ## License
 
